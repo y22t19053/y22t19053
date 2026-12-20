@@ -1,82 +1,88 @@
 # Jason Yao · MacGuffin Works (`@y22t19053`)
 
-Independent researcher and developer turning cross-domain problems into **runnable software, reproducible verifiers, primary-source editions, playable games, and long-form writing**.
+I make games about the cost of a choice. I also write in Chinese and build tools to check code, examine historical sources and verify mathematical claims.
 
-Projects on this account span multiple disciplines by design, but every public repository states **what claim or artifact it produces, how an independent reader can test or falsify it, and where external review currently stands**.
+| Start here · 作品入口 | What you can do |
+| --- | --- |
+| **[Play roll cut die](https://y22t19053.itch.io/roll-cut-die)** | Dodge your past self on a film set. When you die, the set turns 180° and your ghost keeps its old route. |
+| **[Read 别拜关公](https://y22t19053.github.io/bie-bai-guan-gong/)** | 一场公共事件，怎么就成了站队题？从[序章《你不是在看热闹，你已经进来了》](https://y22t19053.github.io/bie-bai-guan-gong/#ch-3)读起。 |
+| **[Try 浮生牌](https://y22t19053.github.io/FuShengPai/)** | 写下一件拿不定主意的事。翻牌前，想想你最希望看到哪个答案。 |
+| **[Explore 破土计划](https://y22t19053.github.io/han-forensics/)** | Look at a page catalogued as a manuscript. Can you spot the signs of a woodblock print? |
+| **[Run ARK-81](https://y22t19053.github.io/ark-81-coupled-lattice/)** | Would orbital AI still lead once you factor in cooling and cost? Compare 81 scenarios. |
+
+[Games & writing](#games-and-writing) · [Tools](#tools) · [Manuscripts](#manuscripts) · [Math & models](#math-and-models) · [Publications & review](#external-verification-ledger)
+
+## Games and writing
+
+- **[roll cut die](https://github.com/y22t19053/roll-cut-die)** · [Play in your browser or download for Windows](https://y22t19053.itch.io/roll-cut-die) · Godot 4 · 6–9 min · English / 简中
+- **[合理怀疑 · 世纪审判](https://github.com/y22t19053/heli-suspect)** · A courtroom bluffing game. Play testimony face down against bots or friends. [Run locally](https://github.com/y22t19053/heli-suspect#快速开始).
+- **[别拜关公](https://y22t19053.github.io/bie-bai-guan-gong/)** · A short book in Chinese on how online arguments turn people into symbols. [PDF and Markdown editions](https://github.com/y22t19053/bie-bai-guan-gong).
+- **[花粥独立资料站](https://y22t19053.github.io/)** · An unofficial archive of Hua Zhou’s [discography](https://y22t19053.github.io/albums/), songs and live performances. [Site files](https://github.com/y22t19053/y22t19053.github.io).
+
+## Tools
+
+- **[浮生牌 · FuShengPai](https://y22t19053.github.io/FuShengPai/)** · Put a decision into words, draw cards and reconsider your options. [Source](https://github.com/y22t19053/FuShengPai).
+- **[Drop](https://y22t19053.github.io/drop/)** · Paste a share link to extract a video, photo set or Live Photo. [Source](https://github.com/y22t19053/drop).
+- **[game-de-ai](https://github.com/y22t19053/game-de-ai)** · Review AI-assisted game builds with a separate reviewer and a record of each decision. [中文规则](https://github.com/y22t19053/game-de-ai/tree/main/court) · [English guide](https://github.com/y22t19053/game-de-ai/blob/main/README.en.md).
+- **[novel-lint](https://github.com/y22t19053/novel-lint)** · Find choppy sentences and repeated similes in Chinese prose. Compare the [sample chapter](https://github.com/y22t19053/novel-lint/blob/main/examples/chapter.txt) with its [scan report](https://github.com/y22t19053/novel-lint/blob/main/examples/chapter.scan.json).
+- **[验言 · yanyan](https://github.com/y22t19053/yanyan)** · Trace how a conversation moves from a threat to a paid remedy. [Example transcripts](https://github.com/y22t19053/yanyan/tree/main/examples).
+
+## Manuscripts
+
+- **[破土计划 · han-forensics](https://y22t19053.github.io/han-forensics/)** · Compare catalogue entries with scans of manuscripts, printed books and rubbings. [Methods and code](https://github.com/y22t19053/han-forensics).
+- **[Open Silk Road](https://y22t19053.github.io/open-silkroad-eastasian-rare-texts/)** · Explore a multilingual atlas of scans and transcriptions. [Editions](https://github.com/y22t19053/open-silkroad-eastasian-rare-texts) · [Zenodo archive](https://doi.org/10.5281/zenodo.25128423).
+- **[水书 · Shuishu](https://github.com/y22t19053/shuishu-unicode-attestation-2026)** · Browse the [catalogue of 852 volumes](https://github.com/y22t19053/shuishu-unicode-attestation-2026/tree/main/catalog) or read the [Unicode submission](https://github.com/y22t19053/shuishu-unicode-attestation-2026/blob/main/proposal/UTC_WG2_SUI_SCRIPT_EMPIRICAL_PROPOSAL_2026.md).
+- **[玄女奇門 · Xuannü Qimen](https://y22t19053.github.io/xuannu-qimen-somatic-origins-2026/)** · Draw from 56 cards made with images from a 1790 manuscript. [Research notes](https://github.com/y22t19053/xuannu-qimen-somatic-origins-2026).
+- **[Wellcome MS. 3563](https://github.com/y22t19053/wellcome-ms3563-decipherment)** · Read a transcription of the *Emerald Tablet* alongside the proposed historical attributions.
+
+## Math and models
+
+- **[ARK-81](https://y22t19053.github.io/ark-81-coupled-lattice/)** · Compare two models of orbital AI computing capacity across 81 scenarios. [Python simulation](https://github.com/y22t19053/ark-81-coupled-lattice).
+- **[Dice combinatorics](https://github.com/y22t19053/dice-combinatorics-2026)** · Compare the [enumeration script](https://github.com/y22t19053/dice-combinatorics-2026/blob/main/verify_all.py) with the published terms of [OEIS A362633](https://oeis.org/A362633).
+- **[Geometry in Lean 4](https://github.com/y22t19053/lean4-ford-menelaus)** · Inspect the proofs of [Ford’s theorem](https://github.com/y22t19053/lean4-ford-menelaus/blob/main/FordMenelaus/Ford.lean) and [Menelaus’s theorem](https://github.com/y22t19053/lean4-ford-menelaus/blob/main/FordMenelaus/Menelaus.lean).
+- **[Generalized Golomb rulers](https://github.com/y22t19053/padded-golomb-threshold-2026)** · Read the threshold proof for OEIS A400044 and run the [checker](https://github.com/y22t19053/padded-golomb-threshold-2026/blob/main/verify_all.py).
+- **[Packings, coverings and sequence extensions](https://github.com/y22t19053/verified-archival-ciphers-oeis-2026)** · Check geometric constructions using exact rational and algebraic arithmetic.
 
 ## External Verification Ledger
 
-Different domains require different evidence standards: passing a local test suite or a proof kernel is not the same as upstream acceptance or specialist consensus. Results below separate externally accepted contributions from open submissions awaiting review.
+I publish some research as **Changrui Yao**. I track publication, code review and catalogue decisions separately.
 
-### 1. Accepted & Published Upstream
+### Published or merged
 
-- **Integer Sequences ([OEIS](https://oeis.org/))**: Published sequence extension **[`A362633`](https://oeis.org/A362633)** (`a(29)..a(40)`, exact counts of permutation-fair dice sets, credited as *Changrui Yao*).
-- **Geometric Packing & Covering Records ([Erich's Packing Center](https://erich-friedman.github.io/packing/))**: **32 certified records** verified in exact rational / algebraic arithmetic and published live (*Changrui Yao*):
-  - `19` unequal-circle product-of-radii packings in a unit square (`n = 5, 6, 8, 9, 11..25`) on **[Math Magic (`1219.html`)](https://erich-friedman.github.io/mathmagic/1219.html)**
-  - `6` circles-covering-squares records (`n = 13..18`) on **[`circovsqu`](https://erich-friedman.github.io/packing/circovsqu/)**
-  - `7` triangles-covering-triangles records (`n = 18..24`) on **[`tricovtri`](https://erich-friedman.github.io/packing/tricovtri/)**
-- **IIIF Ecosystem Registry ([IIIF/awesome-iiif](https://github.com/IIIF/awesome-iiif))**: Merged **[`#505`](https://github.com/IIIF/awesome-iiif/pull/505)** indexing `han-forensics` under Image Tools.
-- **Historical & Classical Cipher Benchmarks**:
-  - **[dbourdeau/cyphersolver](https://github.com/dbourdeau/cyphersolver)**: Merged **[`#2462`](https://github.com/dbourdeau/cyphersolver/pull/2462)** (Henry Debosnys 1883 4-page `1,081`-glyph primary-scan audit), **[`#2467`](https://github.com/dbourdeau/cyphersolver/pull/2467)** (Count Bernstorff 1917 German Diplomatic Hat Code 75 expansion to `797` entries & Foreign Office No. 206 text), and **[`#2470`](https://github.com/dbourdeau/cyphersolver/pull/2470)** (*Liber Primus* Top 25 `#4` 75-page corpus reconciliation & 5-control verifier).
-  - **[Dukotah/cicada3301](https://github.com/Dukotah/cicada3301)**: Merged **[`#54`](https://github.com/Dukotah/cicada3301/pull/54)** (`C21` blind 60-rune classical cipher solver, `12/12` across `113` held-out seeds).
+- **[OEIS](https://oeis.org/)** published terms `a(29)..a(40)` of [A362633](https://oeis.org/A362633) on permutation-fair dice.
+- **[Erich Friedman’s Packing Center](https://erich-friedman.github.io/packing/)** and **Math Magic** credit 32 of my constructions. See the [19 circle packings](https://erich-friedman.github.io/mathmagic/1219.html) in a square, [6 square coverings with circles](https://erich-friedman.github.io/packing/circovsqu/) and [7 triangle coverings with triangles](https://erich-friedman.github.io/packing/tricovtri/).
+- **[IIIF/awesome-iiif](https://github.com/IIIF/awesome-iiif)** merged [#505](https://github.com/IIIF/awesome-iiif/pull/505), listing `han-forensics` under Image Tools.
+- **[dbourdeau/cyphersolver](https://github.com/dbourdeau/cyphersolver)** merged the four-page Debosnys scan audit [#2462](https://github.com/dbourdeau/cyphersolver/pull/2462), Bernstorff archival update (797 entries) [#2467](https://github.com/dbourdeau/cyphersolver/pull/2467) and 75-page *Liber Primus* corpus reconciliation [#2470](https://github.com/dbourdeau/cyphersolver/pull/2470).
+- **[Dukotah/cicada3301](https://github.com/Dukotah/cicada3301)** merged the C21 contribution [#54](https://github.com/Dukotah/cicada3301/pull/54).
 
-### 2. Open Submissions & Under External Review
+<details>
+<summary><strong>Open submissions, catalogue correspondence and closed work</strong> · 20 December 2026</summary>
 
-- **Lean 4 / Mathlib ([leanprover-community/mathlib4](https://github.com/leanprover-community/mathlib4))**:
-  - **[`#47486`](https://github.com/leanprover-community/mathlib4/pull/47486)** — Zero-`sorry` formalization of **Ford's theorem (`Q190026`)** on tangent Ford circles (*open, CI build passing, awaiting maintainer review*).
-  - **[`#47484`](https://github.com/leanprover-community/mathlib4/pull/47484)** — Coordinate-free **Menelaus's theorem (`Q193882`)** (*closed in favor of and consolidated into active upstream PR [`#39809`](https://github.com/leanprover-community/mathlib4/pull/39809) per maintainer guidance*).
-- **Blind Running-Key Cryptanalysis ([Dukotah/cicada3301](https://github.com/Dukotah/cicada3301))**: **[`#61`](https://github.com/Dukotah/cicada3301/pull/61)** — `C23` five-tier blind running-key solver crossing `66.4%` (Tier A), `67.2%` (Tier B), `75.2%` (Tier D), and `83.2%` (Tier E) (*open, awaiting benchmark review*).
-- **OEIS Pending Queue**: **`A403805`** (Erdős Problem `#535` $f_3(n)$ exact values, *proposed draft awaiting OEIS editorial review*).
-- **Standards & Museum Cataloguing Submissions**:
-  - **Unicode Script Encoding Working Group**: Docketed as **`SEW/26-153`** (`2026-12-15`, *Shuishu* `ISO 15924 Shui/530` 852-codex IIIF attestation; *awaiting working-group review*).
-  - **Institutional Curatorial Errata**: IIIF canvas-level errata and physical-format identifications acknowledged and routed to cataloguing teams at the **British Library EAP** (`EAP143`/`EAP460`), **Wellcome Collection** (`Collections Information`), **Stiftsbibliothek St. Gallen** (`Cod. Sang. 553`), **Archivo de la Corona de Aragón**, **Uppsala University Library**, and **Tallinn City Archives** (*routed for curatorial evaluation; catalogue updates remain at each institution's discretion*).
+- **[Mathlib](https://github.com/leanprover-community/mathlib4)** · The Lean formalization of Ford’s theorem [#47486](https://github.com/leanprover-community/mathlib4/pull/47486) is open for review. I closed my Menelaus submission [#47484](https://github.com/leanprover-community/mathlib4/pull/47484) in favor of the existing [#39809](https://github.com/leanprover-community/mathlib4/pull/39809).
+- **Cicada** · The C23 contribution [#61](https://github.com/Dukotah/cicada3301/pull/61) is open for review.
+- **OEIS** · [A403805](https://oeis.org/A403805) is allocated to me. My draft covers exact values of $f_3(n)$ for Erdős problem 535.
+- **Unicode** · The Script Encoding Working Group docketed the Shuishu submission as `SEW/26-153` on 15 December 2026. Review is pending.
+- **Catalogue corrections** · The British Library EAP (EAP143 and EAP460), Wellcome Collection, Stiftsbibliothek St. Gallen (Cod. Sang. 553), Archivo de la Corona de Aragón, Uppsala University Library and Tallinn City Archives have routed my corrections for review. Each institution decides which changes to adopt.
 
-## Repository Map & Lifecycle Status
+</details>
 
-Repositories follow four explicit operational states so breadth never depends on memory: **`Active`** (currently under iteration), **`Awaiting Review`** (artifact complete, tracking external feedback), **`Stable`** (shipped runnable tool, game, or edition), and **`Archived`** (completed exploration preserved with reproducible scripts).
+<details>
+<summary><strong>Project status and working principles</strong></summary>
 
-### Mathematics, Physics & Cybernetic Modeling
+These labels describe the state of my work on 20 December 2026. “Archived work” means I have wrapped up that edition.
 
-| Repository | Status | Evidence Standard | Scope |
-| :--- | :---: | :--- | :--- |
-| **[verified-archival-ciphers-oeis-2026](https://github.com/y22t19053/verified-archival-ciphers-oeis-2026)** | `Active` | Exact `Fraction` / SymPy certificates (`32` records live) | Exact-arithmetic geometric packings and coverings, C++17 OEIS sequence extensions, and standalone historical cipher verifiers. |
-| **[lean4-ford-menelaus](https://github.com/y22t19053/lean4-ford-menelaus)** | `Awaiting Review` | Lean 4 `v4.37.0` kernel (`0 sorry`, standard axioms) | Standalone companion package for Ford's theorem (`Q190026`, `mathlib4#47486`) and coordinate-free Menelaus's theorem (`Q193882`). |
-| **[dice-combinatorics-2026](https://github.com/y22t19053/dice-combinatorics-2026)** | `Stable` | Exact enumeration + OEIS `A362633` live | Exact enumeration of permutation-fair dice sets (`A362633`) and multi-tournament Schütte dice constructions. |
-| **[padded-golomb-threshold-2026](https://github.com/y22t19053/padded-golomb-threshold-2026)** | `Stable` | Constructive proof + exhaustive checker | Proof of $a(n) = \text{A006463}(n)$ for OEIS `A400044` and exact sub-threshold schedules for Problem 4 of Gupta & O'Brien. |
-| **[ark-81-coupled-lattice](https://github.com/y22t19053/ark-81-coupled-lattice)** | `Stable` | Zero-dep simulation + 6/6 deterministic audit tests | 81-scenario coupled-feedback audit (`2027Q1–2036Q4`) testing open-loop orbital AI compute extrapolations against physical bottleneck couplings. |
+| Status | Projects |
+| --- | --- |
+| Active | Packings, coverings and sequence extensions |
+| Awaiting review | Geometry in Lean 4, Shuishu, Xuannü Qimen, Wellcome MS. 3563 |
+| Stable | 合理怀疑, 别拜关公, FuShengPai, Drop, game-de-ai, novel-lint, yanyan, dice combinatorics, generalized Golomb rulers, ARK-81 |
+| Archived work | roll cut die (jam version), han-forensics, Open Silk Road |
+| Reference site | 花粥独立资料站 |
 
-### Computational Philology & Historical Manuscripts
+### Working Principles
 
-| Repository | Status | Evidence Standard | Scope |
-| :--- | :---: | :--- | :--- |
-| **[han-forensics](https://github.com/y22t19053/han-forensics)** | `Archived` | IIIF primary-scan coordinates + CP-SAT (`v1.2.0`) | 5-blade forensics engine separating mislabelled prints/rubbings from manuscripts across `533+` overseas records, exact `65`-edge *Guangyun* polyphonic cut, and 3D IAU 1976 compass precession (`IIIF/awesome-iiif#505`). |
-| **[open-silkroad-eastasian-rare-texts](https://github.com/y22t19053/open-silkroad-eastasian-rare-texts)** | `Archived` | `18/18` verifiers + [Zenodo DOI](https://doi.org/10.5281/zenodo.25128423) (`v2.0.0`) | 29-track multilingual primary-source diplomatic editions and Renaissance/early-modern cipher reconstructions via strict IIIF region pointers. |
-| **[shuishu-unicode-attestation-2026](https://github.com/y22t19053/shuishu-unicode-attestation-2026)** | `Awaiting Review` | `18,839` IIIF canvases + `SEW/26-153` filing | Full-corpus IIIF census of `852` endangered Sui *Shuishu* codices in BL `EAP143`/`EAP460`, rescuing `38` undated or misattributed volumes via sexagenary colophon checks. |
-| **[xuannu-qimen-somatic-origins-2026](https://github.com/y22t19053/xuannu-qimen-somatic-origins-2026)** | `Awaiting Review` | Primary text alignment (`v1.0.0`, scholar correspondence) | Comparative philological study linking Tsinghua *Shifa* somatic diagrams, Nine-Palace hemerology, and an 18th-century 56-card cipher deck. |
-| **[wellcome-ms3563-decipherment](https://github.com/y22t19053/wellcome-ms3563-decipherment)** | `Awaiting Review` | Folio-level cipher table (*historical claims open to review*) | Substitution-table decipherment and diplomatic transcription of the coded *Emerald Tablet* and red-ink formulae in Wellcome MS. 3563; proposed historical attributions await specialist paleographic review. |
+- **Separate self-checks from external review.** Tests check the implementation. Lean checks a proof against its definitions. Editors, maintainers, curators and players assess the result independently.
+- **Use deterministic checks first.** I use exact arithmetic, constraint solvers and parsers where they can settle a question.
+- **Keep projects runnable.** I favor standard-library scripts and static sites so readers can revisit older work with minimal setup.
 
-### Agent Verification & Rhetoric / Prose Tooling
-
-| Repository | Status | Evidence Standard | Scope |
-| :--- | :---: | :--- | :--- |
-| **[game-de-ai](https://github.com/y22t19053/game-de-ai)** | `Stable` | Adversarial `court.mjs` code-level rejection gates | Zero-dependency delivery court and 8 agent skills enforcing independent judge separation (`JUDGE_IS_AUTHOR`), monolith caps, and anti-slop prose/audio checks. |
-| **[novel-lint](https://github.com/y22t19053/novel-lint)** | `Stable` | Deterministic stdlib AST/regex + verbatim quote check | Two-tier Chinese prose linter (`Python 3.9+`, 0 deps) catching telegraph "period cancer", simile runs, and fake-colloquial padding with CI exit codes. |
-| **[yanyan](https://github.com/y22t19053/yanyan)** | `Stable` | `84`-check zero-false-positive regression suite | Six-axis conversational manipulation and rhetoric structure analyzer (Barnum vagueness, double-bind cold reading, fear-to-cure chains, persona shifts). |
-
-### Shipped Games, Web Apps & Long-Form Writing
-
-| Repository | Status | Delivery Format | Scope |
-| :--- | :---: | :--- | :--- |
-| **[roll-cut-die](https://github.com/y22t19053/roll-cut-die)** | `Archived` | Godot 4.3 · **[Play on itch.io](https://y22t19053.itch.io/roll-cut-die)** | Isometric soundstage roguelike (4 acts, 12 sets) where every prior take replays across the stage floor; shipped for GitHub Game Off 2026 & Tiny Loop Jam 2026. |
-| **[heli-suspect](https://github.com/y22t19053/heli-suspect)** | `Stable` | Web / Windows Desktop / Android APK + AI bot tests | *Reasonable Doubt: Trial of the Century* (`合理怀疑·世纪审判`) — multiplayer & AI-backfilled courtroom bluffing and hidden-testimony game. |
-| **[bie-bai-guan-gong](https://github.com/y22t19053/bie-bai-guan-gong)** | `Stable` | 59,158-char Monograph (`v1.0` PDF / Markdown / Web) | *Stop Worshipping Guan Gong* (`别拜关公`) — book-length historical and cultural critique published in full readable editions (Oct 2026). |
-| **[FuShengPai](https://github.com/y22t19053/FuShengPai)** | `Stable` | Vanilla JS · **[Live App](https://y22t19053.github.io/FuShengPai/)** | Open-source card-based decision reflection tool hosted on GitHub Pages. |
-| **[drop](https://github.com/y22t19053/drop)** | `Stable` | Vanilla JS + CF Worker · **[Live App](https://y22t19053.github.io/drop/)** | Zero-build static media and LivePhoto extractor running client-side on GitHub Pages with optional single-file edge relay. |
-
-*(Remaining public repositories consist of active upstream contribution forks — `cyphersolver`, `cicada3301`, `mathlib4`, `awesome-iiif` — and the `y22t19053.github.io` static Pages root.)*
-
-## Working Principles
-
-- **Separate self-checks from external acceptance.** Code tests prove deterministic consistency; Lean kernels prove theorem validity relative to definitions; only upstream maintainers, editors, curators, and players grant external acceptance.
-- **Deterministic first, model calls second.** Anything exact rational arithmetic, CP-SAT, swept-segment geometry, or zero-dependency parsers can decide should not rely on probabilistic generation.
-- **Zero unnecessary dependencies & clean archival.** Pure `stdlib` CLI tools and static web builds stay runnable years after an exploration is paused or archived.
+</details>

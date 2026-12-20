@@ -12,6 +12,10 @@ I make games about the cost of a choice. I also write in Chinese and build tools
 
 [Games & writing](#games-and-writing) · [Tools](#tools) · [Manuscripts](#manuscripts) · [Math & models](#math-and-models) · [Publications & review](#external-verification-ledger)
 
+**试玩反馈 · [Leave a comment on itch.io](https://y22t19053.itch.io/roll-cut-die#comments)**  
+哪一刻你第一次分不清是自己走错了，还是镜头转了？告诉我当时在哪一棚、按了什么、原以为会发生什么。  
+When did you first lose your bearings? Tell me the stage, the key you pressed and what you expected to happen.
+
 ## Games and writing
 
 - **[roll cut die](https://github.com/y22t19053/roll-cut-die)** · [Play in your browser or download for Windows](https://y22t19053.itch.io/roll-cut-die) · Godot 4 · 6–9 min · English / 简中
@@ -60,9 +64,9 @@ I publish some research as **Changrui Yao**. I track publication, code review an
 
 - **[Mathlib](https://github.com/leanprover-community/mathlib4)** · The Lean formalization of Ford’s theorem [#47486](https://github.com/leanprover-community/mathlib4/pull/47486) is open for review. I closed my Menelaus submission [#47484](https://github.com/leanprover-community/mathlib4/pull/47484) in favor of the existing [#39809](https://github.com/leanprover-community/mathlib4/pull/39809).
 - **Cicada** · The C23 contribution [#61](https://github.com/Dukotah/cicada3301/pull/61) is open for review.
-- **OEIS** · [A403805](https://oeis.org/A403805) is allocated to me. My draft covers exact values of $f_3(n)$ for Erdős problem 535.
-- **Unicode** · The Script Encoding Working Group docketed the Shuishu submission as `SEW/26-153` on 15 December 2026. Review is pending.
-- **Catalogue corrections** · The British Library EAP (EAP143 and EAP460), Wellcome Collection, Stiftsbibliothek St. Gallen (Cod. Sang. 553), Archivo de la Corona de Aragón, Uppsala University Library and Tallinn City Archives have routed my corrections for review. Each institution decides which changes to adopt.
+- **OEIS** · [A403805](https://oeis.org/A403805) is my draft for $f_3(n)$ in Erdős problem 535. I posted [115 terms](https://github.com/y22t19053/verified-archival-ciphers-oeis-2026/blob/main/erdos/erdos_535_r3_115terms/b_file_f3_1_to_115.txt). An [independent computation](https://github.com/teorth/erdosproblems/issues/767#issuecomment-7860404981) matched all of the first 30 and stopped there.
+- **Unicode** · I contacted Unicode about the [Shuishu proposal and supporting evidence](https://github.com/y22t19053/shuishu-unicode-attestation-2026). I received submission instructions and am awaiting confirmation of formal review.
+- **Catalogue corrections** · I sent proposed corrections to the British Library EAP, Wellcome Collection, Stiftsbibliothek St. Gallen, Archivo de la Corona de Aragón, Uppsala University Library and Tallinn City Archives. Responses vary by collection. Wellcome forwarded my findings, and Uppsala asked about my method.
 
 </details>
 
@@ -74,7 +78,7 @@ These labels describe the state of my work on 20 December 2026. “Archived work
 | Status | Projects |
 | --- | --- |
 | Active | Packings, coverings and sequence extensions |
-| Awaiting review | Geometry in Lean 4, Shuishu, Xuannü Qimen, Wellcome MS. 3563 |
+| Awaiting review | Geometry in Lean 4, Xuannü Qimen, Wellcome MS. 3563 |
 | Stable | 合理怀疑, 别拜关公, FuShengPai, Drop, game-de-ai, novel-lint, yanyan, dice combinatorics, generalized Golomb rulers, ARK-81 |
 | Archived work | roll cut die (jam version), han-forensics, Open Silk Road |
 | Reference site | 花粥独立资料站 |

@@ -2,13 +2,13 @@
 
 I make games about the cost of a choice. I also write in Chinese and build tools to check code, examine historical sources and verify mathematical claims.
 
-| Start here · 作品入口 | What you can do |
-| --- | --- |
-| **[Play roll cut die](https://y22t19053.itch.io/roll-cut-die)** | Dodge your past self on a film set. When you die, the set turns 180° and your ghost keeps its old route. |
-| **[Read 别拜关公](https://y22t19053.github.io/bie-bai-guan-gong/)** | 一场公共事件，怎么就成了站队题？从[序章《你不是在看热闹，你已经进来了》](https://y22t19053.github.io/bie-bai-guan-gong/#ch-3)读起。 |
-| **[Try 浮生牌](https://y22t19053.github.io/FuShengPai/)** | 写下一件拿不定主意的事。翻牌前，想想你最希望看到哪个答案。 |
-| **[Explore 破土计划](https://y22t19053.github.io/han-forensics/)** | Look at a page catalogued as a manuscript. Can you spot the signs of a woodblock print? |
-| **[Run ARK-81](https://y22t19053.github.io/ark-81-coupled-lattice/)** | Would orbital AI still lead once you factor in cooling and cost? Compare 81 scenarios. |
+| 作品入口 | Start here |
+| :--- | :--- |
+| **[roll cut die](https://y22t19053.itch.io/roll-cut-die)** | Play on itch.io. Death turns the film set 180°. Your ghost still walks the old route. |
+| **[别拜关公](https://y22t19053.github.io/bie-bai-guan-gong/)** | 一场公共事件，怎么就成了站队题？从[序章《你不是在看热闹，你已经进来了》](https://y22t19053.github.io/bie-bai-guan-gong/#ch-3)读起。 |
+| **[浮生牌](https://y22t19053.github.io/FuShengPai/)** | 写下一件拿不定主意的事。翻牌前，想想你最希望看到哪个答案。 |
+| **[破土计划](https://y22t19053.github.io/han-forensics/)** | Look at a page catalogued as a manuscript. Can you spot the signs of a woodblock print? |
+| **[ARK-81](https://y22t19053.github.io/ark-81-coupled-lattice/)** | Would orbital AI still lead once you factor in cooling and cost? Compare 81 scenarios. |
 
 [Games & writing](#games-and-writing) · [Tools](#tools) · [Manuscripts](#manuscripts) · [Math & models](#math-and-models) · [Publications & review](#external-verification-ledger)
 
